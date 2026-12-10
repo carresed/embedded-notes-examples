@@ -12,11 +12,11 @@ SysTick, and MCO1 on PA8 outputs PLL / 4 = 21 MHz.
 | Check | LED (PC13) toggles every 500 ms · PA8 = 21 MHz · debugger: `sws` = 2, `SystemCoreClock` = 84000000 |
 | Status | builds in CI, not tested on hardware |
 
-## Notes on the article
+## Notes on the article (corrected on 2026-12-10)
 
-Three lines differ from the article, each marked `FIX` in `main.c`:
+The article now has the PLLP and flash latency fixes below. The explanation is kept here. Three lines differ from the article, each marked `FIX` in `main.c`:
 
-1. **PLLP encoding.** The article writes `(4 << RCC_PLLCFGR_PLLP_Pos)` for "P = 4". PLLP is a
+1. **PLLP encoding.** The article wrote `(4 << RCC_PLLCFGR_PLLP_Pos)` for "P = 4". PLLP is a
    2-bit code (00 = /2, 01 = /4, 10 = /6, 11 = /8, RM0368 §6.3.2): 4 sets a reserved bit and
    leaves the code at 00, so the PLL divides by 2 and SYSCLK becomes 168 MHz, twice the F401
    maximum. Divide by 4 is `(1 << RCC_PLLCFGR_PLLP_Pos)`.

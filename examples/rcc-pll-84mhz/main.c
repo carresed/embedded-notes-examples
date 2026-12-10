@@ -25,7 +25,7 @@ void clock_init_84mhz(void)
     while (!(RCC->CR & RCC_CR_HSERDY));
 
     /* 2. Flash wait states for 84 MHz
-       FIX: the article uses FLASH_ACR_LATENCY_5WS. The F401 needs 2 WS at 84 MHz with
+       FIX: the article used FLASH_ACR_LATENCY_5WS (now corrected there). The F401 needs 2 WS at 84 MHz with
        VDD 2.7-3.6 V (RM0368); 5 WS works but makes every flash access slower. */
     FLASH->ACR = FLASH_ACR_LATENCY_2WS
                | FLASH_ACR_PRFTEN
@@ -40,8 +40,8 @@ void clock_init_84mhz(void)
     /* 4. PLL: 25 MHz / 25 * 336 / 4 = 84 MHz
        FIX: M = 25 for the Black Pill's 25 MHz crystal (article: M = 8 for an 8 MHz HSE).
        FIX: PLLP is a code, not the divider: 00 = /2, 01 = /4, 10 = /6, 11 = /8 (RM0368).
-            The article writes (4 << RCC_PLLCFGR_PLLP_Pos): that sets a reserved bit and leaves
-            PLLP = 00, i.e. /2 -> 168 MHz, twice the F401 maximum. /4 is code 1. */
+            (4 << RCC_PLLCFGR_PLLP_Pos) would set a reserved bit and leave PLLP = 00, i.e. /2
+            -> 168 MHz, twice the F401 maximum. /4 is code 1. */
     RCC->PLLCFGR = (25 << RCC_PLLCFGR_PLLM_Pos)
                  | (336 << RCC_PLLCFGR_PLLN_Pos)
                  | (1  << RCC_PLLCFGR_PLLP_Pos)
