@@ -24,8 +24,7 @@ The article now has the fixes below. The explanation is kept here (RM0090, DAC a
    011 = TIM5, 100 = TIM2, 101 = TIM4, 110 = EXTI line 9, 111 = software). TIM6 is 000: nothing to set.
    With the original line the DAC would never be triggered by TIM6.
 2. **Alignment.** The table is left-aligned (`<< 4`) but was sent to `DAC_DHR12R1`, which is
-   right-aligned: the output would be a 16x too large value that wraps and is clipped to the 12 low
-   bits. The target is `DHR12L1`.
+   right-aligned: only bits 11:0 are used, so the output would be (value x 16) mod 4096, a distorted waveform. The target is `DHR12L1`.
 3. **FCR.** `DMA_FCR_DMDIS` does not exist (the bit is `DMA_SxFCR_DMDIS`) and DMDIS = 1 *disables*
    direct mode, the opposite of the comment. Direct mode is `FCR = 0`.
 4. **DMA request timing.** The DAC raises the DMA request when the trigger occurs (with DMAENx set),
