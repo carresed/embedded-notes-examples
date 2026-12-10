@@ -20,6 +20,17 @@ fetch STMicroelectronics/cmsis-device-g4 v1.2.6  g4
 fetch STMicroelectronics/cmsis-device-l4 v1.7.5  l4
 fetch STMicroelectronics/cmsis-device-u5 v1.4.3  u5
 fetch STMicroelectronics/stm32f4xx-hal-driver v1.8.6 hal-f4
+# FreeRTOS kernel (MIT), only what the examples build: core, heap_4 and the Cortex-M33 port without TrustZone.
+if [ ! -d "$DEST/freertos" ]; then
+  echo "fetching FreeRTOS/FreeRTOS-Kernel V11.1.0"
+  git -c advice.detachedHead=false clone -q --depth 1 --branch V11.1.0 https://github.com/FreeRTOS/FreeRTOS-Kernel.git "$DEST/freertos-src"
+  mkdir -p "$DEST/freertos/portable/GCC" "$DEST/freertos/portable/MemMang"
+  cp "$DEST"/freertos-src/tasks.c "$DEST"/freertos-src/queue.c "$DEST"/freertos-src/list.c "$DEST"/freertos-src/LICENSE.md "$DEST/freertos/"
+  cp -R "$DEST/freertos-src/include" "$DEST/freertos/include"
+  cp -R "$DEST/freertos-src/portable/GCC/ARM_CM33_NTZ" "$DEST/freertos/portable/GCC/"
+  cp "$DEST/freertos-src/portable/MemMang/heap_4.c" "$DEST/freertos/portable/MemMang/"
+  rm -rf "$DEST/freertos-src"
+fi
 # CMSIS_5 is large: keep only the core headers.
 if [ -d "$DEST/core/CMSIS" ]; then
   mkdir -p "$DEST/core-include"

@@ -43,13 +43,14 @@ set(CPU_h7 -mcpu=cortex-m7  -mfpu=fpv5-d16    -mfloat-abi=hard)
 set(CPU_u5 -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
 
 # add_example(<name> TARGET <F401|F411|F407|H743|G474|L476|U575> SOURCES <files...>
-#             [LINKER <script>] [DEFINES <defs...>] [HAL <modules...>])
+#             [LINKER <script>] [DEFINES <defs...>] [HAL <modules...>] [FREERTOS])
 # Every example gets ST's startup file and SystemInit for its MCU, plus common/syscalls.c. LINKER replaces the default
 # linker script (common/ld/<target>.ld + sections.ld) for examples that are about the linker.
 # HAL (STM32F4 only) adds ST's HAL with the listed modules (e.g. HAL gpio rcc cortex i2c), for
-# articles whose code uses it; configuration in common/hal/f4/stm32f4xx_hal_conf.h.
+# articles whose code uses it. FREERTOS (U575 only) builds the kernel with the Cortex-M33 port
+# without TrustZone and heap_4; the example provides its own FreeRTOSConfig.h; configuration in common/hal/f4/stm32f4xx_hal_conf.h.
 function(add_example name)
-  cmake_parse_arguments(EX "" "TARGET;LINKER" "SOURCES;DEFINES;HAL" ${ARGN})
+  cmake_parse_arguments(EX "FREERTOS" "TARGET;LINKER" "SOURCES;DEFINES;HAL" ${ARGN})
   set(fam ${${EX_TARGET}_FAMILY})
   if(NOT fam)
     message(FATAL_ERROR "${name}: unknown TARGET '${EX_TARGET}'")
@@ -74,6 +75,16 @@ function(add_example name)
     endforeach()
     target_compile_definitions(${name} PRIVATE USE_HAL_DRIVER)
     target_include_directories(${name} PRIVATE ${hal}/Inc ${CMAKE_SOURCE_DIR}/common/hal/f4)
+  endif()
+  if(EX_FREERTOS)
+    if(NOT fam STREQUAL "u5")
+      message(FATAL_ERROR "${name}: FREERTOS is only set up for STM32U5")
+    endif()
+    set(rtos ${CMSIS}/freertos)
+    set(rtos_port ${rtos}/portable/GCC/ARM_CM33_NTZ/non_secure)
+    target_sources(${name} PRIVATE ${rtos}/tasks.c ${rtos}/queue.c ${rtos}/list.c
+      ${rtos}/portable/MemMang/heap_4.c ${rtos_port}/port.c ${rtos_port}/portasm.c)
+    target_include_directories(${name} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} ${rtos}/include ${rtos_port})
   endif()
   if(EX_LINKER)
     set(ld ${CMAKE_CURRENT_SOURCE_DIR}/${EX_LINKER})
