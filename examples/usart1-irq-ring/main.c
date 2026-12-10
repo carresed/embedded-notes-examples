@@ -5,8 +5,8 @@
  *
  * usart1_init() (BRR 0x2D9 = 115200 baud at 84 MHz), the TX/RX ring buffers, USART1_IRQHandler()
  * and process_nmea() are the article's code. Two notes (details in the README):
- *   - the article's process_nmea() shows '\n' and '\r' broken across lines; here they are the
- *     intended character constants;
+ *   - the article's process_nmea() showed '\n' and '\r' broken across lines (fixed in the
+ *     article since 2026-12-10);
  *   - the article's GPS example reads the GPS on USART2 but parses the USART1 buffer and has no
  *     USART2 handler. This example keeps one port: send NMEA-like lines to USART1 and each
  *     complete line comes back with its sentence type and length.

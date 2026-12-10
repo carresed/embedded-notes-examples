@@ -13,10 +13,12 @@ assembler `process_nmea()`. Each complete line comes back with its sentence type
 | Try | 115200 8N1, send `$GPGGA,123519,4807.038,N,...` + Enter → `got GPGGA (n chars)` |
 | Status | builds in CI, not tested on hardware |
 
-## Notes on the article
+## Notes on the article (corrected on 2026-12-10)
 
-1. **`'\n'` and `'\r'` are broken in the published code.** In `process_nmea()` the two
-   character constants appear as a quote, a line break and a quote, so the snippet does not
+Point 1 is fixed in the article. The explanation is kept here.
+
+1. **`'\n'` and `'\r'` were broken in the published code.** In `process_nmea()` the two
+   character constants appeared as a quote, a line break and a quote, so the snippet does not
    compile as shown. The intended code is `byte == '\n'` and `byte != '\r'`.
 2. **GPS example.** The practical example configures the GPS on USART2 (9600 baud) but parses the
    USART1 receive buffer, and no USART2 interrupt handler is shown. This example keeps a single
