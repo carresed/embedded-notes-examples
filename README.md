@@ -14,6 +14,11 @@ through. Each example keeps the article's code as it is and adds only what is ne
 
 | Example | Article | MCU / board | Status |
 |---|---|---|---|
+| [rcc-pll-f411-100mhz](examples/rcc-pll-f411-100mhz) | [RCC: PLL and flash latency](https://blog.carrese.eu/articles/2026-05-31-stm32-rcc-pll-flash-latency/) | STM32F411 · Black Pill F411 | builds in CI |
+| [usart2-ring-buffer](examples/usart2-ring-buffer) | [USART interrupt-driven ring buffer](https://blog.carrese.eu/articles/2026-06-04-stm32-usart-interrupt-ring-buffer/) | STM32F401 · Black Pill | builds in CI |
+| [exti-button](examples/exti-button) | [EXTI at register level](https://blog.carrese.eu/articles/2026-06-11-stm32-exti-external-interrupt-register-level/) | STM32F401 · Nucleo-F401RE | builds in CI |
+| [rcc-pll-84mhz](examples/rcc-pll-84mhz) | [RCC at register level: HSE, PLL, clock switch](https://blog.carrese.eu/articles/2026-06-12-stm32-rcc-clock-config-pll-register/) | STM32F401 · Black Pill | builds in CI |
+| [usart1-irq-ring](examples/usart1-irq-ring) | [USART interrupts at register level](https://blog.carrese.eu/articles/2026-07-04-stm32-usart-interrupt-register-level/) | STM32F401 · Black Pill | builds in CI |
 | [uart-dma-idle](examples/uart-dma-idle) | [UART reception with DMA and IDLE line detection](https://blog.carrese.eu/articles/2026-12-01-stm32-uart-dma-idle-line-variable-length/) | STM32F401 · Black Pill | builds in CI |
 | [h7-dma-dtcm](examples/h7-dma-dtcm) | [STM32H7 DMA buffers in DTCM](https://blog.carrese.eu/articles/2026-12-02-stm32h7-dma-dtcm-buffers-linker-script/) | STM32H743 · Nucleo-H743ZI | builds in CI |
 | [bootloader-jump](examples/bootloader-jump) | [Bootloader to application jump: what to reset](https://blog.carrese.eu/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/) | STM32F401 · Black Pill | builds in CI |
@@ -53,7 +58,7 @@ common/              small helpers shared by examples (newlib stubs, board LED)
 tools/               CMSIS download, toolchain lookup
 ```
 
-Supported MCUs: STM32F401, STM32F407, STM32G474, STM32H743, STM32L476, STM32U575. An example picks
+Supported MCUs: STM32F401, STM32F411, STM32F407, STM32G474, STM32H743, STM32L476, STM32U575. An example picks
 its MCU in its `CMakeLists.txt`:
 
 ```cmake
