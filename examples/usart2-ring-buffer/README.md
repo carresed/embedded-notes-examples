@@ -13,8 +13,10 @@ A small line parser answers commands.
 | Try | 115200 8N1: `help`, `led` (toggles PC13), `hello Davide` |
 | Status | builds in CI, not tested on hardware |
 
-## Notes on the article
+## Notes on the article (corrected on 2026-12-10)
+
+The BRR comment is fixed in the article. The explanation is kept here.
 
 - The LED is PC13 on the Black Pill; the article toggles PA5 (Nucleo LED).
-- The BRR comment says `42000000 / 115200 = 365 -> 0x16D`; integer division gives **364
+- The BRR comment said `42000000 / 115200 = 365 -> 0x16D`; integer division gives **364
   (0x16C)**. The baud rate is still within 0.2 %, so the code works.

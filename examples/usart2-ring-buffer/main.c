@@ -35,8 +35,7 @@ void usart_init(void)
     GPIOA->AFR[0] |=  (7 << (2 * 4) | 7 << (3 * 4));  // AF7 = USART2
 
     // 115200 baud @ 42 MHz APB1
-    USART2->BRR = 42000000 / 115200;  // = 365 -> 0x16D
-    // NOTE: integer division gives 364 (0x16C), not 365; the baud rate is still within 0.2%.
+    USART2->BRR = 42000000 / 115200;  // = 364 (0x16C): 115384 baud, +0.16 %
 
     // Enable USART, TX, RX, RXNE interrupt
     USART2->CR1 = USART_CR1_UE | USART_CR1_TE | USART_CR1_RE |
