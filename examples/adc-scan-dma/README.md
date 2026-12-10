@@ -33,8 +33,8 @@ The article now has all the fixes below. The explanation is kept here.
    followed `ADON` immediately. `CR2` is now written once with `ADON` set, after the delay.
 5. **DMA channel.** `DMA_SxCR_CHSEL_0` is channel 1; ADC1 is channel 0 of DMA2 Stream 0
    (RM0368, DMA2 request mapping), so the field stays 0.
-6. **FCR.** `FCR = DMA_SxCR_DMDIS` wrote a CR bit mask into FCR and, in effect, *disables*
-   direct mode. Direct mode (no FIFO) is `FCR = 0`.
+6. **FCR.** `DMA_SxCR_DMDIS` does not exist (the bit is `DMA_SxFCR_DMDIS`), and setting it
+   *disables* direct mode, the opposite of the comment. Direct mode (no FIFO) is `FCR = 0`.
 7. **Handler.** `DMA2_Stream0->SR` does not exist: the stream flags are in `DMA2->LISR` /
    `LIFCR`. `DMA2_Stream0_IRQn` was also never enabled in the NVIC.
 8. **PUPDR mask.** `&= ~(a) | (b) | ...` only negates the first term. Now `&= ~((a) | (b) | ...)`.
