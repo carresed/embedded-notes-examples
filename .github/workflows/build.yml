@@ -1,0 +1,26 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gcc-arm-none-eabi libnewlib-arm-none-eabi cmake ninja-build
+      - name: Cache CMSIS
+        uses: actions/cache@v4
+        with:
+          path: cmsis
+          key: cmsis-${{ hashFiles('tools/fetch-cmsis.sh') }}
+      - name: Fetch CMSIS
+        run: tools/fetch-cmsis.sh
+      - name: Build (Debug)
+        run: cmake --preset Debug && cmake --build --preset Debug
+      - name: Build (Release)
+        run: cmake --preset Release && cmake --build --preset Release

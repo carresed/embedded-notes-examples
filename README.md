@@ -1,0 +1,68 @@
+# embedded-notes-examples
+
+[![build](https://github.com/carresed/embedded-notes-examples/actions/workflows/build.yml/badge.svg)](https://github.com/carresed/embedded-notes-examples/actions/workflows/build.yml)
+
+Complete, compilable programs for the code in the articles of
+[Embedded Notes](https://blog.carrese.eu), my blog about firmware problems that are badly
+documented: errata, DMA and cache traps, faults, linker scripts.
+
+An article shows the code that matters; here it is in a program you can build, flash and step
+through. Each example keeps the article's code as it is and adds only what is needed to run it
+(clocks, GPIO, a way to see the result), with a short README.
+
+## Examples
+
+| Example | Article | MCU / board | Status |
+|---|---|---|---|
+| [uart-dma-idle](examples/uart-dma-idle) | [UART reception with DMA and IDLE line detection](https://blog.carrese.eu/articles/2026-12-01-stm32-uart-dma-idle-line-variable-length/) | STM32F401 · Black Pill | builds in CI |
+| [h7-dma-dtcm](examples/h7-dma-dtcm) | [STM32H7 DMA buffers in DTCM](https://blog.carrese.eu/articles/2026-12-02-stm32h7-dma-dtcm-buffers-linker-script/) | STM32H743 · Nucleo-H743ZI | builds in CI |
+| [bootloader-jump](examples/bootloader-jump) | [Bootloader to application jump: what to reset](https://blog.carrese.eu/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/) | STM32F401 · Black Pill | builds in CI |
+| [unaligned-ldrd](examples/unaligned-ldrd) | [Unaligned access faults: LDRD and packed structs](https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/) | STM32F401 · Black Pill | builds in CI |
+
+**Status:** *tested on hardware* means I ran it on the board listed and saw the documented result.
+*Builds in CI* means it compiles cleanly for that MCU on every push but has not been run on a
+board yet: treat it as a starting point and check it on your hardware.
+
+Articles with their own repository:
+[cortex-m-fault-decoder](https://github.com/carresed/cortex-m-fault-decoder) (HardFault decoder)
+and [stm32f4-bare-metal](https://github.com/carresed/stm32f4-bare-metal) (register-level STM32F401
+examples with a USB console).
+
+## Build
+
+Needs `arm-none-eabi-gcc` with newlib, CMake ≥ 3.22 and Ninja.
+
+```sh
+./build.sh            # Debug; ./build.sh Release for -Os
+```
+
+The first run downloads the CMSIS headers at fixed versions (`tools/fetch-cmsis.sh`): Arm CMSIS 5
+core headers and ST's `cmsis-device-*` packages (startup files, `system_stm32*.c`, register
+definitions), both Apache-2.0. Binaries end up in `build/<Debug|Release>/bin/` as `.elf` and `.bin`.
+
+On macOS without a toolchain on `PATH`, `tools/env.sh` uses the GCC, CMake and Ninja installed by
+the STM32Cube extension for VS Code.
+
+## Layout
+
+```
+examples/<name>/     one folder per article: main.c, CMakeLists.txt, README.md
+common/ld/           one memory map per MCU + shared sections (sections.ld)
+common/              small helpers shared by examples (newlib stubs, board LED)
+tools/               CMSIS download, toolchain lookup
+```
+
+Supported MCUs: STM32F401, STM32F407, STM32G474, STM32H743, STM32L476, STM32U575. An example picks
+its MCU in its `CMakeLists.txt`:
+
+```cmake
+add_example(uart-dma-idle TARGET F401 SOURCES main.c)
+```
+
+No HAL: the examples are register-level on top of CMSIS, so what the article explains is what the
+code does.
+
+## License
+
+MIT, see [LICENSE](LICENSE). CMSIS files are downloaded at build time and keep their own
+Apache-2.0 licence.
