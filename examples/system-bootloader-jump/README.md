@@ -38,7 +38,7 @@ Notes without an article change:
 * The article's prose says the application "reconfigures the system clock back to HSI", but the function does
   not. `prepare_for_bootloader()` does it: HSI as SYSCLK, PLL/HSE/CSS off, 0 wait states, peripherals reset,
   NVIC cleared, `VTOR = 0`. This is the state after a reset, which is what the ROM code was written for. PRIMASK is
-  left set, as in the article; ST's own bootloader entry examples do the same.
+  left set, as in the article.
 * The option-byte section (nBOOT0 / nBOOT_SEL) is for G0/G4/L5/U5 and has no counterpart on the F401: no option
   byte is touched here. The listing uses `OB->USER`, which does not exist; the register is `FLASH->OPTR`.
 * `STM32_Programmer_CLI -c port=USART1` is not a valid port name: the port is the serial device (`/dev/ttyUSB0`,
