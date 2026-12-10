@@ -18,6 +18,7 @@ through. Each example keeps the article's code as it is and adds only what is ne
 | [h7-dma-dtcm](examples/h7-dma-dtcm) | [STM32H7 DMA buffers in DTCM](https://blog.carrese.eu/articles/2026-12-02-stm32h7-dma-dtcm-buffers-linker-script/) | STM32H743 · Nucleo-H743ZI | builds in CI |
 | [bootloader-jump](examples/bootloader-jump) | [Bootloader to application jump: what to reset](https://blog.carrese.eu/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/) | STM32F401 · Black Pill | builds in CI |
 | [unaligned-ldrd](examples/unaligned-ldrd) | [Unaligned access faults: LDRD and packed structs](https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/) | STM32F401 · Black Pill | builds in CI |
+| [i2c-busy-recovery](examples/i2c-busy-recovery) | [I2C BUSY flag stuck high: bus recovery](https://blog.carrese.eu/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/) | STM32F401 · Black Pill | builds in CI |
 
 **Status:** *tested on hardware* means I ran it on the board listed and saw the documented result.
 *Builds in CI* means it compiles cleanly for that MCU on every push but has not been run on a
@@ -59,10 +60,13 @@ its MCU in its `CMakeLists.txt`:
 add_example(uart-dma-idle TARGET F401 SOURCES main.c)
 ```
 
-No HAL: the examples are register-level on top of CMSIS, so what the article explains is what the
-code does.
+Most examples are register-level on top of CMSIS, so what the article explains is what the code
+does. When an article uses ST's HAL, its example does too (`HAL gpio rcc i2c ...` in its
+`CMakeLists.txt`): the STM32F4 HAL is downloaded at a fixed version like CMSIS, and its
+configuration is `common/hal/f4/stm32f4xx_hal_conf.h`.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). CMSIS files are downloaded at build time and keep their own
-Apache-2.0 licence.
+MIT, see [LICENSE](LICENSE). CMSIS (Apache-2.0) and the STM32F4 HAL (BSD-3-Clause) are
+downloaded at build time and keep their own licences; `common/hal/f4/stm32f4xx_hal_conf.h` is
+based on ST's template and keeps ST's licence ([common/hal/f4/LICENSE.md](common/hal/f4/LICENSE.md)).
