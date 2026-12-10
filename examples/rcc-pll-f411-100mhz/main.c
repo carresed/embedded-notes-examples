@@ -2,10 +2,11 @@
  * STM32F411 from HSI to 100 MHz: PLL dividers and flash latency at register level.
  * Article: https://blog.carrese.eu/articles/2026-05-31-stm32-rcc-pll-flash-latency/
  *
- * SystemClock_HSI_100MHz() is the article's practical example, plus one addition marked "FIX":
- * the regulator must be in voltage scale 1 before the PLL is turned on, because the F411 leaves
- * reset in scale 2, which is specified up to 84 MHz only (RM0383, PWR_CR.VOS; the new scale is
- * applied when the PLL is enabled). See the README for the other notes on this article.
+ * SystemClock_HSI_100MHz() is the article's practical example. The voltage scale 1 and PLLQ
+ * lines were missing in the original and are now in the article too. The regulator must be in
+ * voltage scale 1 before the PLL is turned on, because the F411 leaves reset in scale 2, which
+ * is specified up to 84 MHz only (RM0383, PWR_CR.VOS; the new scale is applied when the PLL is
+ * enabled). See the README for the other notes on this article.
  *
  *   PLL input = 16 MHz HSI / M(8) = 2 MHz, VCO = 2 MHz x N(100) = 200 MHz,
  *   SYSCLK = 200 MHz / P(2) = 100 MHz; APB1 = 50 MHz (max 50), APB2 = 100 MHz.
@@ -17,7 +18,8 @@
 #include "stm32f4xx.h"
 
 void SystemClock_HSI_100MHz(void) {
-    // FIX (not in the article): voltage scale 1 for 100 MHz. PWR clock on, VOS = 11.
+    // Voltage scale 1 for 100 MHz (missing in the original article, now added there).
+    // PWR clock on, VOS = 11.
     RCC->APB1ENR |= RCC_APB1ENR_PWREN;
     (void)RCC->APB1ENR;
     PWR->CR = (PWR->CR & ~PWR_CR_VOS) | PWR_CR_VOS;
@@ -31,6 +33,7 @@ void SystemClock_HSI_100MHz(void) {
     RCC->PLLCFGR = (8 << RCC_PLLCFGR_PLLM_Pos)
                  | (100 << RCC_PLLCFGR_PLLN_Pos)
                  | (0 << RCC_PLLCFGR_PLLP_Pos)
+                 | (5 << RCC_PLLCFGR_PLLQ_Pos)   // Q = 5: 200 / 5 = 40 MHz (USB is not usable with this VCO)
                  | RCC_PLLCFGR_PLLSRC_HSI;
 
     RCC->CR |= RCC_CR_PLLON;
