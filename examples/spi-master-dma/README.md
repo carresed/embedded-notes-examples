@@ -35,8 +35,8 @@ The article now has all the fixes below. The explanation is kept here; each is m
    PA5 (bits 10-11) was never set to AF. Now PA4 = output, PA5-PA7 = AF in one pass.
 4. **OSPEEDR.** `0x3F00` covers PA4-PA6 and not PA7 (MOSI); `0xFF00` covers PA4-PA7.
 5. **Stale DMA flags.** The streams must have their flags cleared before `EN` is set; the TX
-   stream's transfer-complete flag was never cleared by the handler, so a second transfer would
-   not start. The flags of both streams are cleared before enabling.
+   stream's transfer-complete flag was never cleared by the handler, so a second transfer may
+   not start (RM0368: clear the flags before setting EN). The flags of both streams are cleared before enabling.
 6. **NVIC.** `TCIE` was set but `DMA2_Stream0_IRQn` was never enabled.
 7. **BSY.** The handler now waits for `BSY = 0` before releasing CS, as the article's own
    checklist says.
