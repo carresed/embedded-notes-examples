@@ -1,0 +1,7 @@
+/* STM32F411xE: 512 KB flash, 128 KB SRAM */
+MEMORY
+{
+  FLASH (rx)  : ORIGIN = 0x08000000, LENGTH = 512K
+  RAM   (xrw) : ORIGIN = 0x20000000, LENGTH = 128K
+}
+INCLUDE sections.ld

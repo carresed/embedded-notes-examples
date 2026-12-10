@@ -18,6 +18,9 @@ endif()
 set(F401_FAMILY f4)
 set(F401_DEVICE STM32F401xC)
 set(F401_STARTUP startup_stm32f401xc.s)
+set(F411_FAMILY f4)
+set(F411_DEVICE STM32F411xE)
+set(F411_STARTUP startup_stm32f411xe.s)
 set(F407_FAMILY f4)
 set(F407_DEVICE STM32F407xx)
 set(F407_STARTUP startup_stm32f407xx.s)
@@ -39,7 +42,7 @@ set(CPU_l4 -mcpu=cortex-m4  -mfpu=fpv4-sp-d16 -mfloat-abi=hard)
 set(CPU_h7 -mcpu=cortex-m7  -mfpu=fpv5-d16    -mfloat-abi=hard)
 set(CPU_u5 -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
 
-# add_example(<name> TARGET <F401|F407|H743|G474|L476|U575> SOURCES <files...>
+# add_example(<name> TARGET <F401|F411|F407|H743|G474|L476|U575> SOURCES <files...>
 #             [LINKER <script>] [DEFINES <defs...>] [HAL <modules...>])
 # Every example gets ST's startup file and SystemInit for its MCU, plus common/syscalls.c. LINKER replaces the default
 # linker script (common/ld/<target>.ld + sections.ld) for examples that are about the linker.
