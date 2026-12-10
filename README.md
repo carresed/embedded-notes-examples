@@ -16,6 +16,7 @@ through. Each example keeps the article's code as it is and adds only what is ne
 |---|---|---|---|
 | [rcc-pll-f411-100mhz](examples/rcc-pll-f411-100mhz) | [RCC: PLL and flash latency](https://blog.carrese.eu/articles/2026-05-31-stm32-rcc-pll-flash-latency/) | STM32F411 · Black Pill F411 | builds in CI |
 | [timer-input-capture](examples/timer-input-capture) | [STM32 Timer Input Capture: Measuring Frequency and Duty Cycle](https://blog.carrese.eu/articles/2026-06-01-stm32-timer-input-capture-frequency-duty-cycle/) | STM32F401 · Black Pill | builds in CI |
+| [i2c-master-register](examples/i2c-master-register) | [STM32 I2C Master Mode at Register Level](https://blog.carrese.eu/articles/2026-06-03-stm32-i2c-master-register-level/) | STM32F401 · Black Pill | builds in CI |
 | [usart2-ring-buffer](examples/usart2-ring-buffer) | [USART interrupt-driven ring buffer](https://blog.carrese.eu/articles/2026-06-04-stm32-usart-interrupt-ring-buffer/) | STM32F401 · Black Pill | builds in CI |
 | [exti-button](examples/exti-button) | [EXTI at register level](https://blog.carrese.eu/articles/2026-06-11-stm32-exti-external-interrupt-register-level/) | STM32F401 · Nucleo-F401RE | builds in CI |
 | [rcc-pll-84mhz](examples/rcc-pll-84mhz) | [RCC at register level: HSE, PLL, clock switch](https://blog.carrese.eu/articles/2026-06-12-stm32-rcc-clock-config-pll-register/) | STM32F401 · Black Pill | builds in CI |
