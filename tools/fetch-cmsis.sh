@@ -1,12 +1,14 @@
 #!/bin/sh
-# Download the CMSIS core headers (Arm) and the STM32 device headers, startup files and
-# system files (ST) used by the examples, at fixed versions, into ./cmsis (not committed).
-# Both are Apache-2.0; their LICENSE files are kept next to the sources.
+# Download the CMSIS core headers (Arm), the STM32 device headers, startup files and system
+# files (ST) and, for the examples that use it, ST's STM32F4 HAL, at fixed versions, into
+# ./cmsis (not committed). CMSIS is Apache-2.0, the HAL BSD-3-Clause; their LICENSE files are
+# kept next to the sources.
 set -eu
 cd "$(dirname "$0")/.."
 DEST=cmsis
 fetch() {  # fetch <repo> <tag> <dir>: shallow clone of one tag
   [ -d "$DEST/$3" ] && return 0
+  [ "$3" = core ] && [ -d "$DEST/core-include" ] && return 0   # already trimmed, see below
   echo "fetching $1 $2"
   git -c advice.detachedHead=false clone -q --depth 1 --branch "$2" "https://github.com/$1.git" "$DEST/$3"
   rm -rf "$DEST/$3/.git"
@@ -17,6 +19,7 @@ fetch STMicroelectronics/cmsis-device-h7 v1.10.8 h7
 fetch STMicroelectronics/cmsis-device-g4 v1.2.6  g4
 fetch STMicroelectronics/cmsis-device-l4 v1.7.5  l4
 fetch STMicroelectronics/cmsis-device-u5 v1.4.3  u5
+fetch STMicroelectronics/stm32f4xx-hal-driver v1.8.6 hal-f4
 # CMSIS_5 is large: keep only the core headers.
 if [ -d "$DEST/core/CMSIS" ]; then
   mkdir -p "$DEST/core-include"
