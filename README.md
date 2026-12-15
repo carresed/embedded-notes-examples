@@ -52,6 +52,7 @@ through. Each example keeps the article's code as it is and adds only what is ne
 | [unaligned-ldrd](examples/unaligned-ldrd) | [Unaligned access faults: LDRD and packed structs](https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/) | STM32F401 · Black Pill | builds in CI |
 | [i2c-busy-recovery](examples/i2c-busy-recovery) | [I2C BUSY flag stuck high: bus recovery](https://blog.carrese.eu/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/) | STM32F401 · Black Pill | builds in CI |
 | [tick64-torn-read](examples/tick64-torn-read) | [Cortex-M: Torn Reads of a 64-bit Tick Counter Shared with an ISR, and Lock-Free Ways to Fix Them](https://blog.carrese.eu/articles/2026-12-11-cortex-m-64-bit-tick-counter-torn-reads/) | STM32F401 · Black Pill | builds in CI |
+| [newlib-locks](examples/newlib-locks) | [FreeRTOS + newlib: printf and malloc from Several Tasks Corrupt the Heap — Locks, Reentrancy and Fixes](https://blog.carrese.eu/articles/2026-12-13-freertos-newlib-malloc-printf-heap-corruption/) | STM32U575 · Nucleo-U575ZI-Q | builds in CI |
 
 **Status:** *tested on hardware* means I ran it on the board listed and saw the documented result.
 *Builds in CI* means it compiles cleanly for that MCU on every push but has not been run on a
