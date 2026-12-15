@@ -29,9 +29,9 @@ The article's Fix 3 (`__atomic_load_8` override) is a sketch that the article it
 so it is not built here. Names differ from the article only where several `millis64()` versions
 must coexist.
 
-## Notes on the article
+## Notes on the article (corrected on 2026-12-15)
 
-No functional errors in the code. Two small points in the text:
+The article now has both corrections below. No functional errors in the code; the two points were:
 
 - "A timeout or a log timestamp that is wrong by exactly 2^32 ms": in the article's own table the
   torn value is 2^32 − 1 ticks ahead (`0x1_FFFF_FFFF` instead of `0x1_0000_0000`), so "about

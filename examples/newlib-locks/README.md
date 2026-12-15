@@ -36,9 +36,10 @@ needs to be provided. Other toolchains may differ: use the `nm` command of the a
 FreeRTOS config is `FreeRTOSConfig.h` in this folder (heap 24 KB for the three tasks and their
 TCBs).
 
-## Notes on the article
+## Notes on the article (corrected on 2026-12-15)
 
-The code is correct. One statement about the kernel source does not match it:
+The article now has this correction, and also notes that `struct _reent` is small with newlib-nano.
+The code is correct. One statement about the kernel source did not match it:
 
 - Wrong: "both functions are usable before the scheduler starts: in the kernel source
   `xTaskResumeAll()` only does scheduling work when `xSchedulerRunning` is true (single-core
