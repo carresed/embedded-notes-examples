@@ -1,6 +1,6 @@
 # MPU regions: five-region layout and three caught violations
 
-Article: [STM32 MPU Configuration: Protecting Memory Regions in Production Firmware](https://blog.carrese.eu/articles/2026-06-23-stm32-mpu-memory-protection-configuration/)
+Article: [STM32 MPU Configuration: Protecting Memory Regions in Production Firmware](https://carrese.eu/blog/articles/2026-06-23-stm32-mpu-memory-protection-configuration/)
 
 `MPU_Init_Production()` from the article programs five regions (flash, SRAM data, RTOS area,
 task stack area, peripherals) with PRIVDEFENA. The program then drops to unprivileged thread

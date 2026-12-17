@@ -1,7 +1,7 @@
 /*
  * I2C master at register level: CCR/TRISE timing, write and read sequences, error handling,
  * LM75 temperature read (STM32F401, I2C1).
- * Article: https://blog.carrese.eu/articles/2026-06-03-stm32-i2c-master-register-level/
+ * Article: https://carrese.eu/blog/articles/2026-06-03-stm32-i2c-master-register-level/
  *
  * The "Code from the article" blocks are the article's code: standard-mode timing, i2c_master_write(),
  * i2c_master_read(), wait_flag() and lm75_read_temp(). One change, marked "FIX": TRISE = 43 in

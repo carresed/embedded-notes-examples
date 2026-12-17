@@ -1,7 +1,7 @@
 /*
  * RTC calendar, backup registers, tamper with timestamp and wake-up timer from Stop 2
  * (STM32L476, register level).
- * Article: https://blog.carrese.eu/articles/2026-06-20-stm32-rtc-backup-domain-tamper-wakeup/
+ * Article: https://carrese.eu/blog/articles/2026-06-20-stm32-rtc-backup-domain-tamper-wakeup/
  *
  * Board: Nucleo-L476RG, 4 MHz MSI (reset default). LD2 = PA5, B1 = PC13 = TAMP1 (low when pressed).
  * The RTC runs from the 32.768 kHz LSE crystal of the board; if the LSE does not start in about a

@@ -1,6 +1,6 @@
 # Timer input capture: frequency and duty cycle
 
-Article: [STM32 Timer Input Capture: Measuring Frequency and Duty Cycle at Register Level](https://blog.carrese.eu/articles/2026-06-01-stm32-timer-input-capture-frequency-duty-cycle/)
+Article: [STM32 Timer Input Capture: Measuring Frequency and Duty Cycle at Register Level](https://carrese.eu/blog/articles/2026-06-01-stm32-timer-input-capture-frequency-duty-cycle/)
 
 TIM2 channels 1 and 2 both look at the same pin (PA0): CH1 captures the rising edge, CH2 the
 falling edge, and the ISR turns the two timestamps into period, high time, frequency and duty

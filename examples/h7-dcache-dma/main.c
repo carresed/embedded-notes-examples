@@ -1,6 +1,6 @@
 /*
  * STM32H743: D-Cache and DMA coherency, shown with memory-to-memory DMA1 transfers.
- * Article: https://blog.carrese.eu/articles/2026-06-14-stm32h7-dcache-dma-coherency/
+ * Article: https://carrese.eu/blog/articles/2026-06-14-stm32h7-dcache-dma-coherency/
  *
  * Board: Nucleo-H743ZI (64 MHz HSI after reset, no clock setup).
  * I- and D-cache are enabled. Buffers in AXI SRAM are cacheable (write-back, write-allocate);

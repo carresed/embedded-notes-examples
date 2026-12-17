@@ -1,7 +1,7 @@
 /*
  * STM32F1/F4 I2C BUSY flag stuck high: errata workaround, SWRST and 9-clock bus recovery
  * (STM32F401, HAL).
- * Article: https://blog.carrese.eu/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/
+ * Article: https://carrese.eu/blog/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/
  *
  * i2c1_bus_recover() and i2c_write_retry() are the code from the article. main() recovers the
  * bus before HAL_I2C_Init(), as the article recommends, then writes one byte to a slave every

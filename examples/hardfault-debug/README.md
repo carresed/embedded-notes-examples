@@ -1,6 +1,6 @@
 # HardFault capture on Cortex-M4: naked handler, stacked frame, CFSR/HFSR/BFAR
 
-Article: [STM32 HardFault debugging: reading Cortex-M fault registers without a debugger](https://blog.carrese.eu/articles/2026-06-22-stm32-hardfault-debug-register-level/)
+Article: [STM32 HardFault debugging: reading Cortex-M fault registers without a debugger](https://carrese.eu/blog/articles/2026-06-22-stm32-hardfault-debug-register-level/)
 
 The article's naked `HardFault_Handler` and `hard_fault_capture()` are used as they are; `printf()` is
 redirected to a polled USART2 transmitter. Nothing faults by default. `FAULT_TEST` (a define in

@@ -1,6 +1,6 @@
 # Hardware CRC unit vs software CRC-32 on the STM32F401
 
-Article: [STM32 CRC Peripheral: Hardware Checksum for Data Integrity, Bootloader Verification, and Communication](https://blog.carrese.eu/articles/2026-07-06-stm32-crc-peripheral-hardware-checksum/)
+Article: [STM32 CRC Peripheral: Hardware Checksum for Data Integrity, Bootloader Verification, and Communication](https://carrese.eu/blog/articles/2026-07-06-stm32-crc-peripheral-hardware-checksum/)
 
 The F401 CRC unit is CRC-32/MPEG-2 (RM0368: polynomial 0x04C11DB7, initial value 0xFFFFFFFF, 32-bit
 writes, no reflection, no output XOR). The program computes a CRC over 1 KB of pseudo-random data with

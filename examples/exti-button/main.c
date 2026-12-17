@@ -1,6 +1,6 @@
 /*
  * EXTI at register level: dual-edge button interrupt with software debounce (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-11-stm32-exti-external-interrupt-register-level/
+ * Article: https://carrese.eu/blog/articles/2026-06-11-stm32-exti-external-interrupt-register-level/
  *
  * button_interrupt_init() and EXTI15_10_IRQHandler() are the article's practical example
  * (PC13, both edges, 50 ms debounce with the DWT cycle counter); the DWT setup is the one from

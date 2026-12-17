@@ -1,6 +1,6 @@
 # SPI master with DMA at register level
 
-Article: [STM32 SPI Master Mode at Register Level: Baud Rate, CPOL/CPHA, NSS, and DMA Transfers on STM32F4](https://blog.carrese.eu/articles/2026-06-07-stm32-spi-master-register-dma/)
+Article: [STM32 SPI Master Mode at Register Level: Baud Rate, CPOL/CPHA, NSS, and DMA Transfers on STM32F4](https://carrese.eu/blog/articles/2026-06-07-stm32-spi-master-register-dma/)
 
 SPI1 as master at 5.25 MHz (84 MHz / 16, mode 0, software NSS on PA4), a polling byte transfer,
 and the one-shot full-duplex DMA transfer: RX on DMA2 Stream 0, TX on DMA2 Stream 3, both

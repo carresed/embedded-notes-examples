@@ -1,6 +1,6 @@
 # UART ring buffers with interrupts: RXNE in, TC-driven out, command parser
 
-Article: [STM32 USART Interrupt-Driven Ring Buffer: Lock-Free RX/TX on STM32F4](https://blog.carrese.eu/articles/2026-06-04-stm32-usart-interrupt-ring-buffer/)
+Article: [STM32 USART Interrupt-Driven Ring Buffer: Lock-Free RX/TX on STM32F4](https://carrese.eu/blog/articles/2026-06-04-stm32-usart-interrupt-ring-buffer/)
 
 USART2 at 115200 baud with lock-free single-producer/single-consumer ring buffers: RXNE fills
 the RX buffer, the TC interrupt drains the TX buffer and switches itself off when it is empty.

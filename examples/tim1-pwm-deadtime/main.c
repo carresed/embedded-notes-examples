@@ -1,6 +1,6 @@
 /*
  * TIM1 centre-aligned PWM with dead time, complementary output and break input (STM32F407).
- * Article: https://blog.carrese.eu/articles/2026-06-10-stm32-advanced-timer-pwm-deadtime-complementary/
+ * Article: https://carrese.eu/blog/articles/2026-06-10-stm32-advanced-timer-pwm-deadtime-complementary/
  *
  * The "Code from the article" blocks are the five set-up steps, compute_dtg() and the break
  * handler. Changes are marked "FIX:" (the article now has them) and glue is marked "BOARD:".

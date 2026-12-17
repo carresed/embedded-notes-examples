@@ -1,6 +1,6 @@
 /*
  * MPU regions with a deliberate, recoverable violation (STM32F401, Cortex-M4 MPU with 8 regions).
- * Article: https://blog.carrese.eu/articles/2026-06-23-stm32-mpu-memory-protection-configuration/
+ * Article: https://carrese.eu/blog/articles/2026-06-23-stm32-mpu-memory-protection-configuration/
  *
  * MPU_Init_Production() is the article's code (with the RASR encoding as corrected on 2026-12-10).
  * Three violations are then raised on purpose from unprivileged thread code and must be caught

@@ -1,6 +1,6 @@
 /*
  * DAC channel 1 driven by TIM6 TRGO and circular DMA: a 256-point sine at 48 kS/s (STM32F407).
- * Article: https://blog.carrese.eu/articles/2026-06-19-stm32-dac-timer-trigger-dma-waveform/
+ * Article: https://carrese.eu/blog/articles/2026-06-19-stm32-dac-timer-trigger-dma-waveform/
  *
  * The "Code from the article" block is Steps 1-5 (clocks, TIM6, DAC trigger, DMA1 Stream 5
  * channel 7, sine table). Changes are marked "FIX:" (the article now has them), glue "BOARD:".

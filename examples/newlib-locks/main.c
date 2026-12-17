@@ -1,6 +1,6 @@
 /*
  * FreeRTOS + newlib: malloc from several tasks needs __malloc_lock (STM32U575).
- * Article: https://blog.carrese.eu/articles/2026-12-13-freertos-newlib-malloc-printf-heap-corruption/
+ * Article: https://carrese.eu/blog/articles/2026-12-13-freertos-newlib-malloc-printf-heap-corruption/
  *
  * Two equal-priority tasks (time-sliced) allocate, fill with their own pattern, yield, verify and
  * free: the article's stress test. configUSE_NEWLIB_REENTRANT = 1 gives every task its own

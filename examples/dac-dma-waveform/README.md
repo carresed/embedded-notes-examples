@@ -1,6 +1,6 @@
 # DAC + TIM6 trigger + circular DMA: sine wave generator
 
-Article: [STM32 DAC with Timer Trigger + DMA: Generating Arbitrary Waveforms Without CPU Overhead](https://blog.carrese.eu/articles/2026-06-19-stm32-dac-timer-trigger-dma-waveform/)
+Article: [STM32 DAC with Timer Trigger + DMA: Generating Arbitrary Waveforms Without CPU Overhead](https://carrese.eu/blog/articles/2026-06-19-stm32-dac-timer-trigger-dma-waveform/)
 
 DAC channel 1 (PA4) updated at 48 kS/s by TIM6 TRGO; DMA1 Stream 5 channel 7 copies a 256-point
 left-aligned sine table in circular mode, giving a 187.5 Hz sine over 0..3.3 V with no CPU load.

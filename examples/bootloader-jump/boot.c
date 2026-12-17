@@ -1,6 +1,6 @@
 /*
  * Bootloader -> application jump on Cortex-M: what to reset first (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/
+ * Article: https://carrese.eu/blog/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/
  *
  * The "bootloader" deliberately leaves things running, like a real one would: SysTick with its
  * interrupt, TIM2 with its interrupt enabled in the NVIC and pending. jump_to_app() is the

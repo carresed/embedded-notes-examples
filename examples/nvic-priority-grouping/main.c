@@ -1,6 +1,6 @@
 /*
  * NVIC priority grouping: PRIGROUP, preempt priority vs subpriority (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-05-30-stm32-nvic-priority-grouping/
+ * Article: https://carrese.eu/blog/articles/2026-05-30-stm32-nvic-priority-grouping/
  *
  * The article's HAL calls (priority groups, InterruptPriorities_Init(), the runtime read-back)
  * are used as they are. The test needs no peripheral: TIM2 and USART1 are only used as two

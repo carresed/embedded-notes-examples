@@ -1,6 +1,6 @@
 # RTC calendar, backup registers, tamper and wake-up timer (STM32L476)
 
-Article: [STM32 RTC Backup Domain: VBAT, Backup Registers, Tamper Detection, and Wake-Up from Low-Power Modes](https://blog.carrese.eu/articles/2026-06-20-stm32-rtc-backup-domain-tamper-wakeup/)
+Article: [STM32 RTC Backup Domain: VBAT, Backup Registers, Tamper Detection, and Wake-Up from Low-Power Modes](https://carrese.eu/blog/articles/2026-06-20-stm32-rtc-backup-domain-tamper-wakeup/)
 
 Sets up the RTC from the LSE, writes the calendar once and keeps a magic value and a boot counter in the
 backup registers, captures a tamper timestamp on TAMP1 (PC13), and sleeps in Stop 2 with the RTC wake-up

@@ -1,6 +1,6 @@
 # STM32U5 Stop 2 from FreeRTOS tickless idle, with wake-up time measurement
 
-Article: [STM32U5 STOP2 with FreeRTOS: Treat Wake-up Time as a Firmware Budget](https://blog.carrese.eu/articles/2026-05-28-stm32u5-stop2-freertos-wakeup-budget/)
+Article: [STM32U5 STOP2 with FreeRTOS: Treat Wake-up Time as a Firmware Budget](https://carrese.eu/blog/articles/2026-05-28-stm32u5-stop2-freertos-wakeup-budget/)
 
 The article's `vPortSuppressTicksAndSleep()` (low-power lock, minimum idle time, race check,
 trace GPIO, Stop 2 entry, clock restore) runs on FreeRTOS V11.1.0 (Cortex-M33 port without

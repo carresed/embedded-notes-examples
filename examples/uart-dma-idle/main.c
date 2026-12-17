@@ -1,6 +1,6 @@
 /*
  * Variable-length UART reception with circular DMA + IDLE line detection (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-12-01-stm32-uart-dma-idle-line-variable-length/
+ * Article: https://carrese.eu/blog/articles/2026-12-01-stm32-uart-dma-idle-line-variable-length/
  *
  * USART2 RX (PA3) is received by DMA1 Stream 5 (channel 4) into a circular buffer. New data is
  * handed to app_rx() on three events: DMA half transfer, DMA transfer complete and UART IDLE

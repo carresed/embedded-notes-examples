@@ -1,6 +1,6 @@
 # I2C v2 master at register level: TIMINGR, sequences and error flags (STM32G474)
 
-Article: [STM32 I2C Master Mode: Register-Level Configuration and Error Handling](https://blog.carrese.eu/articles/2026-06-25-stm32-i2c-master-register-error-handling/)
+Article: [STM32 I2C Master Mode: Register-Level Configuration and Error Handling](https://carrese.eu/blog/articles/2026-06-25-stm32-i2c-master-register-error-handling/)
 
 I2C1 as master at 400 kHz (170 MHz kernel clock, `TIMINGR = 0x30C5293F`) with the article's
 `I2C_Master_Transmit()` and `I2C_Master_Read_Register()`. `main()` addresses 0x4C on a bus with no

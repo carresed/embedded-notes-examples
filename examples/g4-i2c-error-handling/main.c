@@ -1,7 +1,7 @@
 /*
  * I2C v2 master at register level: TIMINGR, transmit and register-read sequences, error flags
  * (STM32G474, I2C1, 170 MHz).
- * Article: https://blog.carrese.eu/articles/2026-06-25-stm32-i2c-master-register-error-handling/
+ * Article: https://carrese.eu/blog/articles/2026-06-25-stm32-i2c-master-register-error-handling/
  *
  * The "Code from the article" block is the article's I2C_Master_Transmit(),
  * I2C_Master_Read_Register(), and the TIMINGR/TIMEOUTR setup from its main() (as corrected on

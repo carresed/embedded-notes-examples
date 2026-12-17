@@ -1,6 +1,6 @@
 /*
  * ADC + DMA in circular mode, processed half by half with the HT/TC callbacks (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-05-29-stm32-dma-circular-double-buffer/
+ * Article: https://carrese.eu/blog/articles/2026-05-29-stm32-dma-circular-double-buffer/
  *
  * The "Code from the article" block is the HAL pattern of "A minimal ADC double-buffer pattern"
  * (the cache-maintenance variant is for Cortex-M7 only and is not used on the F401).

@@ -1,6 +1,6 @@
 # FPU at register level: CPACR, NOCP fault, lazy stacking, FPSCR
 
-Article: [STM32 FPU Configuration at Register Level: Enabling, Lazy Stacking, and Hard Fault Pitfalls](https://blog.carrese.eu/articles/2026-06-18-stm32-fpu-configuration-register-level/)
+Article: [STM32 FPU Configuration at Register Level: Enabling, Lazy Stacking, and Hard Fault Pitfalls](https://carrese.eu/blog/articles/2026-06-18-stm32-fpu-configuration-register-level/)
 
 Self-test of the article's FPU code, with no extra hardware: the CPACR enable sequence, a deliberate NOCP UsageFault
 (FPU switched off, one float instruction, the handler checks `UFSR.NOCP`, re-enables the FPU and returns so the

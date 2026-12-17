@@ -1,6 +1,6 @@
 /*
  * Own newlib syscalls for bare-metal STM32: printf() over USART1, a bounded _sbrk (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-08-arm-gcc-syscalls-not-implemented/
+ * Article: https://carrese.eu/blog/articles/2026-06-08-arm-gcc-syscalls-not-implemented/
  *
  * The article's syscalls are used with the correct _sbrk (see the README). No libnosys is linked, so
  * there are no "is not implemented and will always fail" warnings. The shared common/syscalls.c is

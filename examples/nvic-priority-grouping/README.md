@@ -1,6 +1,6 @@
 # NVIC priority grouping: PRIGROUP, preempt priority and subpriority
 
-Article: [STM32 NVIC Priority Grouping: Why Your Interrupt Preemption Is Not Working as Expected](https://blog.carrese.eu/articles/2026-05-30-stm32-nvic-priority-grouping/)
+Article: [STM32 NVIC Priority Grouping: Why Your Interrupt Preemption Is Not Working as Expected](https://carrese.eu/blog/articles/2026-05-30-stm32-nvic-priority-grouping/)
 
 The article's `InterruptPriorities_Init()` and its runtime read-back, plus a self-test of the preemption rule. TIM2 and
 USART1 are used only as two interrupt lines pended by software: the TIM2 handler pends USART1 and checks whether the

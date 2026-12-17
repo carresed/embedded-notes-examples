@@ -1,6 +1,6 @@
 /*
  * PVD (programmable voltage detector) interrupt on EXTI line 16 (STM32G474).
- * Article: https://blog.carrese.eu/articles/2026-06-27-stm32-pvd-programmable-voltage-detector/
+ * Article: https://carrese.eu/blog/articles/2026-06-27-stm32-pvd-programmable-voltage-detector/
  *
  * The "Code from the article" block is the step-by-step configuration (PWR clock, PLS = LEV6,
  * PVDE, EXTI line 16 on both edges, NVIC) and the ISR that reads PVDO, as corrected on 2026-12-10

@@ -1,6 +1,6 @@
 # PVD interrupt on EXTI line 16 (STM32G474)
 
-Article: [STM32 PVD (Programmable Voltage Detector): Replacing External Supervisor ICs with On-Chip Brownout Detection](https://blog.carrese.eu/articles/2026-06-27-stm32-pvd-programmable-voltage-detector/)
+Article: [STM32 PVD (Programmable Voltage Detector): Replacing External Supervisor ICs with On-Chip Brownout Detection](https://carrese.eu/blog/articles/2026-06-27-stm32-pvd-programmable-voltage-detector/)
 
 The article's step-by-step PVD set-up (threshold LEV6, EXTI line 16 on both edges, NVIC) and the
 ISR that reads `PWR_SR2.PVDO` to tell a brown-out from the recovery. The undefined emergency

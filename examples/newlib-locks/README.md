@@ -1,6 +1,6 @@
 # FreeRTOS + newlib: malloc from several tasks needs `__malloc_lock`
 
-Article: [FreeRTOS + newlib: printf and malloc from Several Tasks Corrupt the Heap — Locks, Reentrancy and Fixes](https://blog.carrese.eu/articles/2026-12-13-freertos-newlib-malloc-printf-heap-corruption/)
+Article: [FreeRTOS + newlib: printf and malloc from Several Tasks Corrupt the Heap — Locks, Reentrancy and Fixes](https://carrese.eu/blog/articles/2026-12-13-freertos-newlib-malloc-printf-heap-corruption/)
 
 The article's stress test: two equal-priority, time-sliced tasks allocate a random block, fill it
 with a task-specific pattern, yield, verify and free. `configUSE_NEWLIB_REENTRANT 1` gives each

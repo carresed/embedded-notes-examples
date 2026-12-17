@@ -1,6 +1,6 @@
 # bxCAN filter banks and register-level transmit/receive (silent loopback)
 
-Article: [STM32 bxCAN: Filter Configuration and Message Handling](https://blog.carrese.eu/articles/2026-06-09-stm32-bxcan-filter-config-message-handling/)
+Article: [STM32 bxCAN: Filter Configuration and Message Handling](https://carrese.eu/blog/articles/2026-06-09-stm32-bxcan-filter-config-message-handling/)
 
 The article's register-level filter set-up (bank 0: 32-bit mask), mailbox transmit and FIFO0 receive, plus two more
 banks that show the other layouts: bank 1 in 32-bit list mode and bank 2 in 16-bit mask mode routed to FIFO1.

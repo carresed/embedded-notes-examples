@@ -1,6 +1,6 @@
 /*
  * STM32H743: ADC1 scan of 4 channels, continuous, circular DMA1 Stream 0 into D2 SRAM.
- * Article: https://blog.carrese.eu/articles/2026-06-08-stm32-adc-dma-scan/
+ * Article: https://carrese.eu/blog/articles/2026-06-08-stm32-adc-dma-scan/
  *
  * Board: Nucleo-H743ZI (64 MHz HSI after reset, no clock setup, caches off).
  * Inputs: ADC1 channels 5, 6, 7, 8 = PB1, PF12, PA7, PC5, 0..3.3 V (e.g. PB1 to 3V3, PF12 to GND).

@@ -1,7 +1,7 @@
 /*
  * SPI1 master, full duplex, at register level: pin setup, CR1/CR2, blocking and
  * interrupt-driven exchange, MAX31865-style register read (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-07-02-stm32-spi-register-master-full-duplex/
+ * Article: https://carrese.eu/blog/articles/2026-07-02-stm32-spi-register-master-full-duplex/
  *
  * Steps 1-4 are in spi_init(); spi_write_read(), spi_start_transfer(), SPI1_IRQHandler() and the
  * MAX31865 functions are the article's code. Changes, each marked "FIX" (details in the README;

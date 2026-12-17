@@ -1,6 +1,6 @@
 /*
  * STM32U5 Stop 2 entered from FreeRTOS tickless idle, with the wake-up time measured.
- * Article: https://blog.carrese.eu/articles/2026-05-28-stm32u5-stop2-freertos-wakeup-budget/
+ * Article: https://carrese.eu/blog/articles/2026-05-28-stm32u5-stop2-freertos-wakeup-budget/
  *
  * The article's vPortSuppressTicksAndSleep() policy (lock, minimum idle time, race check, trace
  * GPIO, Stop 2 entry, clock restore) is used as it is. The rest is what the article leaves to the

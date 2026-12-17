@@ -1,6 +1,6 @@
 /*
  * IWDG watchdog with reset-cause detection (STM32F401, WeAct Black Pill).
- * Article: https://blog.carrese.eu/articles/2026-06-15-stm32-iwdg-watchdog-production/
+ * Article: https://carrese.eu/blog/articles/2026-06-15-stm32-iwdg-watchdog-production/
  *
  * The article's IWDG_Init()/IWDG_Feed() (3 s timeout), the DBGMCU freeze and store_reset_cause().
  * The demo hangs ONCE on purpose to show a watchdog reset, then keeps running normally:

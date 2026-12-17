@@ -1,6 +1,6 @@
 # EXTI at register level: dual-edge button with debounce
 
-Article: [STM32 EXTI at Register Level: SYSCFG, GPIO Interrupt Mapping, and NVIC Wiring](https://blog.carrese.eu/articles/2026-06-11-stm32-exti-external-interrupt-register-level/)
+Article: [STM32 EXTI at Register Level: SYSCFG, GPIO Interrupt Mapping, and NVIC Wiring](https://carrese.eu/blog/articles/2026-06-11-stm32-exti-external-interrupt-register-level/)
 
 PC13 routed to EXTI13 through SYSCFG, interrupt on both edges, 50 ms debounce measured with the
 DWT cycle counter. The LED mirrors the button.

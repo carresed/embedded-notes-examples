@@ -1,7 +1,7 @@
 /*
  * USART at register level: BRR calculation, interrupt-driven TX/RX ring buffers and line parsing
  * (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-07-04-stm32-usart-interrupt-register-level/
+ * Article: https://carrese.eu/blog/articles/2026-07-04-stm32-usart-interrupt-register-level/
  *
  * usart1_init() (BRR 0x2D9 = 115200 baud at 84 MHz), the TX/RX ring buffers, USART1_IRQHandler()
  * and process_nmea() are the article's code. Two notes (details in the README):

@@ -1,7 +1,7 @@
 /*
  * Timer input capture: frequency and duty cycle of a PWM signal with TIM2 CH1 + CH2 on the same
  * input pin (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-01-stm32-timer-input-capture-frequency-duty-cycle/
+ * Article: https://carrese.eu/blog/articles/2026-06-01-stm32-timer-input-capture-frequency-duty-cycle/
  *
  * The "Code from the article" block is the dual-channel configuration and the ISR with the
  * duty-cycle computation. One change, marked "FIX": IC2 is mapped on TI1 with CC2S = 10; the

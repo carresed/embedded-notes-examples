@@ -1,6 +1,6 @@
 /*
  * Unaligned access fault on Cortex-M4: casting a byte buffer to uint64_t* (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/
+ * Article: https://carrese.eu/blog/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/
  *
  * A "wire" buffer holds a 64-bit field at an odd offset. read_u64_safe() (memcpy) works on any
  * address. read_u64_cast() (pointer cast, undefined behaviour) makes the compiler emit LDRD,

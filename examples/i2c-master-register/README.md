@@ -1,6 +1,6 @@
 # I2C master at register level: timing, write/read, LM75
 
-Article: [STM32 I2C Master Mode at Register Level: SCL Timing, Start/Stop, and Multi-Byte Transfers](https://blog.carrese.eu/articles/2026-06-03-stm32-i2c-master-register-level/)
+Article: [STM32 I2C Master Mode at Register Level: SCL Timing, Start/Stop, and Multi-Byte Transfers](https://carrese.eu/blog/articles/2026-06-03-stm32-i2c-master-register-level/)
 
 I2C1 in standard mode (100 kHz) with the article's CCR/TRISE values, the master write and read
 sequences, and the LM75 temperature read. The article does not show the initialisation or the

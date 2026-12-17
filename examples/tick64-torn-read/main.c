@@ -1,6 +1,6 @@
 /*
  * Torn reads of a 64-bit tick counter shared with an ISR on Cortex-M4 (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-12-11-cortex-m-64-bit-tick-counter-torn-reads/
+ * Article: https://carrese.eu/blog/articles/2026-12-11-cortex-m-64-bit-tick-counter-torn-reads/
  *
  * SysTick fires every 200 cycles (80 kHz) and increments four counters: the article's plain
  * uint64_t, the same counter read with two 32-bit loads, and the hi/lo pair for the lock-free

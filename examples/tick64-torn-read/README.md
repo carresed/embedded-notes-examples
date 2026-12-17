@@ -1,6 +1,6 @@
 # Torn reads of a 64-bit tick counter shared with an ISR
 
-Article: [Cortex-M: Torn Reads of a 64-bit Tick Counter Shared with an ISR, and Lock-Free Ways to Fix Them](https://blog.carrese.eu/articles/2026-12-11-cortex-m-64-bit-tick-counter-torn-reads/)
+Article: [Cortex-M: Torn Reads of a 64-bit Tick Counter Shared with an ISR, and Lock-Free Ways to Fix Them](https://carrese.eu/blog/articles/2026-12-11-cortex-m-64-bit-tick-counter-torn-reads/)
 
 SysTick runs at 80 kHz and increments a `volatile uint64_t` and a hi/lo pair of 32-bit words.
 The article's boundary test re-seeds the counter 16 ticks below a 32-bit carry and polls a reader

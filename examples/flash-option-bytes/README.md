@@ -1,6 +1,6 @@
 # Flash option bytes on the STM32F401: read-only inspection
 
-Article: [STM32 Flash Option Bytes: RDP Levels, BOR Configuration, Boot Modes, and OTP Programming at Register Level](https://blog.carrese.eu/articles/2026-06-21-stm32-flash-option-bytes-rdp-otp/)
+Article: [STM32 Flash Option Bytes: RDP Levels, BOR Configuration, Boot Modes, and OTP Programming at Register Level](https://carrese.eu/blog/articles/2026-06-21-stm32-flash-option-bytes-rdp-otp/)
 
 This example only **reads** the option bytes (`FLASH->OPTCR`) and the OTP area of the F401 and
 decodes them: RDP level, BOR level (F4 encoding), watchdog/reset user bits, write-protected sectors,

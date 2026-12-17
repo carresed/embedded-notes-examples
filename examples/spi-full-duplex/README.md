@@ -1,6 +1,6 @@
 # SPI master, full duplex, at register level
 
-Article: [STM32 SPI Master Full-Duplex — Register-Level Configuration on STM32F4](https://blog.carrese.eu/articles/2026-07-02-stm32-spi-register-master-full-duplex/)
+Article: [STM32 SPI Master Full-Duplex — Register-Level Configuration on STM32F4](https://carrese.eu/blog/articles/2026-07-02-stm32-spi-register-master-full-duplex/)
 
 SPI1 as master at 5.25 MHz (84 MHz / 16, mode 0, software NSS): the four configuration steps,
 the blocking `spi_write_read()`, the interrupt-driven exchange and the MAX31865 register read.

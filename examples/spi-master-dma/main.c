@@ -1,7 +1,7 @@
 /*
  * SPI1 master with DMA at register level: baud rate selection, software NSS, polling and DMA
  * full-duplex transfers (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-07-stm32-spi-master-register-dma/
+ * Article: https://carrese.eu/blog/articles/2026-06-07-stm32-spi-master-register-dma/
  *
  * The "Code from the article" block is the article's: spi_transfer_byte(), spi1_dma_fullduplex(),
  * the DMA2 Stream 0 handler and spi1_master_init(). The article was corrected on 2026-12-10;

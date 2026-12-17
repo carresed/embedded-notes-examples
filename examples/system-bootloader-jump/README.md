@@ -1,6 +1,6 @@
 # Jump from the application to the STM32 system-memory bootloader
 
-Article: [STM32 System Memory Bootloader: Flashing Firmware Without a Debugger](https://blog.carrese.eu/articles/2026-06-17-stm32-system-bootloader-uart-dfu/)
+Article: [STM32 System Memory Bootloader: Flashing Firmware Without a Debugger](https://carrese.eu/blog/articles/2026-06-17-stm32-system-bootloader-uart-dfu/)
 
 `jump_to_bootloader()` from the article, run on a Black Pill: the application blinks the LED
 (PC13, 500 ms on / 500 ms off, 84 MHz clock), samples the K0 button (PA0) once per loop, and on

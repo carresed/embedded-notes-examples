@@ -1,6 +1,6 @@
 # Bootloader → application jump: what to reset first
 
-Article: [Cortex-M Bootloader to Application Jump: What to Reset When the App Crashes Only Sometimes](https://blog.carrese.eu/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/)
+Article: [Cortex-M Bootloader to Application Jump: What to Reset When the App Crashes Only Sometimes](https://carrese.eu/blog/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/)
 
 Three images for one STM32F401:
 

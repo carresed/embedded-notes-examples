@@ -1,6 +1,6 @@
 # STM32L4: IWDG in Stop mode and under the debugger
 
-Article: [STM32L4: IWDG Resets in Stop/Standby and While Debugging — DBGMCU Freeze Bits vs FLASH_OPTR](https://blog.carrese.eu/articles/2026-12-15-stm32l4-iwdg-reset-stop-standby-debug-freeze/)
+Article: [STM32L4: IWDG Resets in Stop/Standby and While Debugging — DBGMCU Freeze Bits vs FLASH_OPTR](https://carrese.eu/blog/articles/2026-12-15-stm32l4-iwdg-reset-stop-standby-debug-freeze/)
 
 The IWDG has two unrelated freeze mechanisms: `DBGMCU_APB1FZR1.DBG_IWDG_STOP` (core halted by the
 debugger, 1 = frozen) and `FLASH_OPTR.IWDG_STOP` / `IWDG_STDBY` (Stop / Standby, 0 = frozen).

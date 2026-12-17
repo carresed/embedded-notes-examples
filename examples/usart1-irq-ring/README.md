@@ -1,6 +1,6 @@
 # USART at register level: BRR, interrupt ring buffers, line parsing
 
-Article: [STM32 USART Interrupt-Driven Communication — Register-Level Configuration on STM32F4](https://blog.carrese.eu/articles/2026-07-04-stm32-usart-interrupt-register-level/)
+Article: [STM32 USART Interrupt-Driven Communication — Register-Level Configuration on STM32F4](https://carrese.eu/blog/articles/2026-07-04-stm32-usart-interrupt-register-level/)
 
 USART1 at 115200 baud (BRR = 0x2D9 at 84 MHz, as computed in the article), TXE-driven
 transmission from a ring buffer, RXNE reception into a ring buffer, and the article's line

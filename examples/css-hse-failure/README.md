@@ -1,6 +1,6 @@
 # STM32 Clock Security System: HSE failure and fallback to HSI
 
-Article: [STM32 Clock Security System (CSS): Detecting and Recovering from HSE Failure](https://blog.carrese.eu/articles/2026-06-16-stm32-clock-security-system-css/)
+Article: [STM32 Clock Security System (CSS): Detecting and Recovering from HSE Failure](https://carrese.eu/blog/articles/2026-06-16-stm32-clock-security-system-css/)
 
 The program runs at 84 MHz from HSE + PLL, turns CSS on and blinks the LED every 500 ms from
 SysTick. If the crystal stops, the hardware switches to HSI, raises the NMI, and the article's

@@ -1,7 +1,7 @@
 /*
  * ADC scan + DMA at register level: 4 channels (PA0..PA3), continuous conversion, circular DMA
  * into a 256-sample buffer, per-frame processing (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-06-stm32-adc-scan-dma-continuous-conversion/
+ * Article: https://carrese.eu/blog/articles/2026-06-06-stm32-adc-scan-dma-continuous-conversion/
  *
  * Everything between the "Code from the article" markers is the article's code, in its
  * corrected form (2026-12-10). The original differed in these points, all marked "FIX" and

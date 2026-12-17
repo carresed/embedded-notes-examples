@@ -1,6 +1,6 @@
 # RCC at register level: HSE → PLL → 84 MHz on the STM32F401
 
-Article: [STM32 RCC Clock Configuration at Register Level: HSI, HSE, PLL, and System Clock Switching on STM32F4](https://blog.carrese.eu/articles/2026-06-12-stm32-rcc-clock-config-pll-register/)
+Article: [STM32 RCC Clock Configuration at Register Level: HSI, HSE, PLL, and System Clock Switching on STM32F4](https://carrese.eu/blog/articles/2026-06-12-stm32-rcc-clock-config-pll-register/)
 
 `clock_init_84mhz()` follows the article's steps: HSE on, flash wait states, bus prescalers,
 PLL, switch, CSS. The result is visible without instruments: the LED toggles every 500 ms from

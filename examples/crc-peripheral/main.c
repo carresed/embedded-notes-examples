@@ -1,6 +1,6 @@
 /*
  * Hardware CRC unit vs software CRC-32 (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-07-06-stm32-crc-peripheral-hardware-checksum/
+ * Article: https://carrese.eu/blog/articles/2026-07-06-stm32-crc-peripheral-hardware-checksum/
  *
  * The F401 CRC unit (RM0368, chapter "CRC calculation unit") is fixed: polynomial 0x04C11DB7, initial
  * value 0xFFFFFFFF, 32-bit writes, no bit reflection, no output XOR (CRC-32/MPEG-2). The standard

@@ -1,6 +1,6 @@
 # TIM1 centre-aligned PWM with dead time, complementary output and break
 
-Article: [STM32 Advanced Timer PWM: Dead-Time Insertion and Complementary Outputs at Register Level](https://blog.carrese.eu/articles/2026-06-10-stm32-advanced-timer-pwm-deadtime-complementary/)
+Article: [STM32 Advanced Timer PWM: Dead-Time Insertion and Complementary Outputs at Register Level](https://carrese.eu/blog/articles/2026-06-10-stm32-advanced-timer-pwm-deadtime-complementary/)
 
 TIM1 CH1 (PA8) and CH1N (PA7) at 20 kHz, centre-aligned, 50 % duty, 300 ns dead time (DTG = 50),
 break input on PB12 (active high, filtered), `compute_dtg()` and the break handler. **No power stage

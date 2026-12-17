@@ -1,6 +1,6 @@
 /*
  * Dual-bank flash on the STM32G474: program Bank 2, check it, swap the banks (STM32G474).
- * Article: https://blog.carrese.eu/articles/2026-06-13-stm32-dual-bank-flash-swap-ota/
+ * Article: https://carrese.eu/blog/articles/2026-06-13-stm32-dual-bank-flash-swap-ota/
  *
  * Board: NUCLEO-G474RE, 16 MHz HSI, LD2 on PA5.
  *

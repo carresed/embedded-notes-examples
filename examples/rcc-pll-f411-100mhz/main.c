@@ -1,6 +1,6 @@
 /*
  * STM32F411 from HSI to 100 MHz: PLL dividers and flash latency at register level.
- * Article: https://blog.carrese.eu/articles/2026-05-31-stm32-rcc-pll-flash-latency/
+ * Article: https://carrese.eu/blog/articles/2026-05-31-stm32-rcc-pll-flash-latency/
  *
  * SystemClock_HSI_100MHz() is the article's practical example. The voltage scale 1 and PLLQ
  * lines were missing in the original and are now in the article too. The regulator must be in

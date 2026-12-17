@@ -1,6 +1,6 @@
 /*
  * STM32H7: DMA1/DMA2 cannot reach DTCM - buffers stay empty with the default linker script.
- * Article: https://blog.carrese.eu/articles/2026-12-02-stm32h7-dma-dtcm-buffers-linker-script/
+ * Article: https://carrese.eu/blog/articles/2026-12-02-stm32h7-dma-dtcm-buffers-linker-script/
  *
  * The linker script (h743-dma.ld) puts .data/.bss in DTCM, like CubeIDE does, plus the
  * .dma_buffer section in D2 SRAM from the article. The demo runs two memory-to-memory transfers

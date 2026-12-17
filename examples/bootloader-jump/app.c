@@ -1,6 +1,6 @@
 /*
  * Application started by the bootloader-jump example (STM32F401, linked at 0x08020000).
- * Article: https://blog.carrese.eu/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/
+ * Article: https://carrese.eu/blog/articles/2026-12-03-cortex-m-bootloader-to-app-jump-intermittent-crash/
  *
  * First thing in main(): assert_reset_like_state() from the article checks that the bootloader
  * left no enabled or pending interrupt and no running SysTick behind.

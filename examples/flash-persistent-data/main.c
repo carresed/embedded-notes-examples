@@ -1,6 +1,6 @@
 /*
  * Persistent data in internal flash, STM32F401 (WeAct Black Pill).
- * Article: https://blog.carrese.eu/articles/2026-06-02-stm32-flash-memory-write-erase-persistent-data/
+ * Article: https://carrese.eu/blog/articles/2026-06-02-stm32-flash-memory-write-erase-persistent-data/
  *
  * Register-level flash unlock / program / sector erase from the article. The data lives in
  * sector 5 (0x08020000, 128 KB), which the custom linker script f401-data-sector.ld keeps free of

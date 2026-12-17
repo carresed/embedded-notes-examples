@@ -1,6 +1,6 @@
 # ADC scan with circular DMA
 
-Article: [STM32 ADC Scan Sequence with DMA: Continuous Multi-Channel Acquisition on STM32F4](https://blog.carrese.eu/articles/2026-06-06-stm32-adc-scan-dma-continuous-conversion/)
+Article: [STM32 ADC Scan Sequence with DMA: Continuous Multi-Channel Acquisition on STM32F4](https://carrese.eu/blog/articles/2026-06-06-stm32-adc-scan-dma-continuous-conversion/)
 
 Four channels (PA0–PA3 = ADC1_IN0–IN3) converted continuously with a 15-cycle sampling time at
 21 MHz ADC clock, DMA2 Stream 0 writing into a 256-sample circular buffer, and the article's

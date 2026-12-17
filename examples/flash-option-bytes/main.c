@@ -1,6 +1,6 @@
 /*
  * Flash option bytes, RDP, BOR, WRP and OTP: READ-ONLY inspection on an STM32F401 (Black Pill).
- * Article: https://blog.carrese.eu/articles/2026-06-21-stm32-flash-option-bytes-rdp-otp/
+ * Article: https://carrese.eu/blog/articles/2026-06-21-stm32-flash-option-bytes-rdp-otp/
  *
  * By default this program only READS FLASH->OPTCR (RDP level, BOR level, user bits, write-protect
  * bits) and the OTP area (0x1FFF7800, 16 blocks of 32 bytes + 16 lock bytes), decodes them and

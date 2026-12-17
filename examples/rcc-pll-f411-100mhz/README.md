@@ -1,6 +1,6 @@
 # STM32F411 from HSI to 100 MHz: PLL and flash latency
 
-Article: [STM32 RCC Configuration: HSE, PLL, and Flash Latency from Registers](https://blog.carrese.eu/articles/2026-05-31-stm32-rcc-pll-flash-latency/)
+Article: [STM32 RCC Configuration: HSE, PLL, and Flash Latency from Registers](https://carrese.eu/blog/articles/2026-05-31-stm32-rcc-pll-flash-latency/)
 
 The article's practical example: HSI 16 MHz / 8 × 100 / 2 = 100 MHz on an STM32F411, 3 flash
 wait states, APB1 at 50 MHz.

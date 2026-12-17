@@ -1,6 +1,6 @@
 # STM32H7: ADC scan with circular DMA
 
-Article: [STM32 ADC + DMA Scan Mode: Continuous Conversion on H723, H743 and U5](https://blog.carrese.eu/articles/2026-06-08-stm32-adc-dma-scan/)
+Article: [STM32 ADC + DMA Scan Mode: Continuous Conversion on H723, H743 and U5](https://carrese.eu/blog/articles/2026-06-08-stm32-adc-dma-scan/)
 
 ADC1 converts channels 5, 6, 7, 8 in a continuous scan; DMA1 Stream 0 (request 9 through DMAMUX1)
 writes the 16-bit results into a 256-sample circular buffer placed in D2 SRAM (section `.sram` in

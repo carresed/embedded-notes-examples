@@ -1,7 +1,7 @@
 /*
  * UART with interrupts and ring buffers at register level: RX on RXNE, TX driven by the TC
  * interrupt, line-based command parser (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-04-stm32-usart-interrupt-ring-buffer/
+ * Article: https://carrese.eu/blog/articles/2026-06-04-stm32-usart-interrupt-ring-buffer/
  *
  * Everything between the "Code from the article" markers is the article's code. Changes: the
  * LED is PC13 on the Black Pill (the article toggles PA5, the Nucleo LED), rx_overflow is

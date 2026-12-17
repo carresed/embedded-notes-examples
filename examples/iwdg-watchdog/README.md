@@ -1,6 +1,6 @@
 # IWDG watchdog: configuration, debug freeze and reset cause
 
-Article: [STM32 IWDG Watchdog: Silent Reset Prevention in Production Firmware](https://blog.carrese.eu/articles/2026-06-15-stm32-iwdg-watchdog-production/)
+Article: [STM32 IWDG Watchdog: Silent Reset Prevention in Production Firmware](https://carrese.eu/blog/articles/2026-06-15-stm32-iwdg-watchdog-production/)
 
 The article's `IWDG_Init()` / `IWDG_Feed()` with a 3 s timeout, the DBGMCU freeze of the IWDG while
 the debugger halts the core, and `store_reset_cause()` (RCC_CSR flags saved in an RTC backup

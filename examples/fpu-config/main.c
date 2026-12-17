@@ -1,6 +1,6 @@
 /*
  * FPU on the Cortex-M4F at register level: CPACR, NOCP fault, lazy stacking, FPSCR (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-18-stm32-fpu-configuration-register-level/
+ * Article: https://carrese.eu/blog/articles/2026-06-18-stm32-fpu-configuration-register-level/
  *
  * Self-test, no extra hardware:
  *   1. CPACR after SystemInit has CP10/CP11 = 0b11 (bits 23:20).

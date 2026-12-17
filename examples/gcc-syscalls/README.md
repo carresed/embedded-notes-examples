@@ -1,6 +1,6 @@
 # Own newlib syscalls on bare metal: printf over USART1 and a bounded _sbrk
 
-Article: [gcc-arm-none-eabi 11.3: "is not implemented and will always fail"](https://blog.carrese.eu/articles/2026-06-08-arm-gcc-syscalls-not-implemented/)
+Article: [gcc-arm-none-eabi 11.3: "is not implemented and will always fail"](https://carrese.eu/blog/articles/2026-06-08-arm-gcc-syscalls-not-implemented/)
 
 The article's Method 1: provide `_write`, `_sbrk`, `_close`, ... yourself instead of linking libnosys, so
 the "is not implemented and will always fail" warnings disappear and `printf()` really outputs. The

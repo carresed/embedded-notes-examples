@@ -1,6 +1,6 @@
 # Persistent data in internal flash (F401, sector 5)
 
-Article: [STM32 Flash Memory: Writing, Erasing, and Managing Persistent Data at Runtime](https://blog.carrese.eu/articles/2026-06-02-stm32-flash-memory-write-erase-persistent-data/)
+Article: [STM32 Flash Memory: Writing, Erasing, and Managing Persistent Data at Runtime](https://carrese.eu/blog/articles/2026-06-02-stm32-flash-memory-write-erase-persistent-data/)
 
 The article's register-level unlock / word programming / sector erase on the STM32F401, used as an
 append-only record log in sector 5 (0x08020000, 128 KB). A custom linker script

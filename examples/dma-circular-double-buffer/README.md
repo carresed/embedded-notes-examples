@@ -1,6 +1,6 @@
 # ADC + DMA circular mode, processed half by half (HT/TC callbacks)
 
-Article: [STM32 DMA Circular Mode with Double Buffering: The Pattern That Prevents Data Loss](https://blog.carrese.eu/articles/2026-05-29-stm32-dma-circular-double-buffer/)
+Article: [STM32 DMA Circular Mode with Double Buffering: The Pattern That Prevents Data Loss](https://carrese.eu/blog/articles/2026-05-29-stm32-dma-circular-double-buffer/)
 
 The article's HAL pattern: ADC1 converts continuously into a 128-sample buffer through DMA2 Stream 0 in circular mode; the
 half-transfer callback copies the first half, the transfer-complete callback the second, while the DMA fills the other one.

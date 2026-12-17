@@ -1,6 +1,6 @@
 # STM32H7: D-Cache coherency with DMA
 
-Article: [STM32H7 D-Cache Coherency: The DMA Pitfall Every Embedded Engineer Must Understand](https://blog.carrese.eu/articles/2026-06-14-stm32h7-dcache-dma-coherency/)
+Article: [STM32H7 D-Cache Coherency: The DMA Pitfall Every Embedded Engineer Must Understand](https://carrese.eu/blog/articles/2026-06-14-stm32h7-dcache-dma-coherency/)
 
 I-cache and D-cache are on, and DMA1 Stream 0 does memory-to-memory copies between 32-byte
 aligned buffers in AXI SRAM, so no peripheral or wiring is needed. The program shows the two

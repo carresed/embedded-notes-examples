@@ -1,6 +1,6 @@
 # Unaligned 64-bit access: why a cast packed-struct parser faults on LDRD
 
-Article: [Cortex-M Unaligned Access Faults: Why a Cast Packed-Struct Parser Crashes on LDRD, and How to Fix It](https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/)
+Article: [Cortex-M Unaligned Access Faults: Why a Cast Packed-Struct Parser Crashes on LDRD, and How to Fix It](https://carrese.eu/blog/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/)
 
 A 64-bit field sits at an odd offset in a byte buffer, as in a packed wire format. Reading it with
 `memcpy` works; reading it through a `uint64_t *` cast makes GCC emit `LDRD`, which faults on an

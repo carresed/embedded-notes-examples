@@ -1,6 +1,6 @@
 /*
  * Jump from the application to the STM32 system-memory bootloader (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-17-stm32-system-bootloader-uart-dfu/
+ * Article: https://carrese.eu/blog/articles/2026-06-17-stm32-system-bootloader-uart-dfu/
  *
  * Board: Black Pill (STM32F401, 25 MHz HSE, user button K0 on PA0 to ground, USB-C on PA11/PA12).
  * The application runs at 84 MHz and blinks the LED (PC13) slowly. Pressing K0 (or, in the

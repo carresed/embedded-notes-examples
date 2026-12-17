@@ -1,6 +1,6 @@
 /*
  * STM32F4 RCC at register level: HSE -> PLL -> 84 MHz SYSCLK (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-12-stm32-rcc-clock-config-pll-register/
+ * Article: https://carrese.eu/blog/articles/2026-06-12-stm32-rcc-clock-config-pll-register/
  *
  * clock_init_84mhz() follows the article step by step, with three changes marked "FIX" (see the
  * README): the PLLP field encoding, the flash wait states, and M for the Black Pill's 25 MHz

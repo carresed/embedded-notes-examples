@@ -1,6 +1,6 @@
 /*
  * STM32 Clock Security System (CSS): detect an HSE failure and fall back to HSI (STM32F401).
- * Article: https://blog.carrese.eu/articles/2026-06-16-stm32-clock-security-system-css/
+ * Article: https://carrese.eu/blog/articles/2026-06-16-stm32-clock-security-system-css/
  *
  * Board: Black Pill (STM32F401, 25 MHz HSE). The program runs at 84 MHz from HSE + PLL, enables
  * CSS, then blinks the LED (PC13) every 500 ms from SysTick. When CSS fires, the NMI handler from

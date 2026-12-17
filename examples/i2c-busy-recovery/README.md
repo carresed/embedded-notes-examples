@@ -1,6 +1,6 @@
 # I2C BUSY flag stuck high: bus recovery with 9 clocks and SWRST
 
-Article: [STM32F1/F4 I2C BUSY Flag Stuck High: Errata Workaround, SWRST and 9-Clock Bus Recovery](https://blog.carrese.eu/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/)
+Article: [STM32F1/F4 I2C BUSY Flag Stuck High: Errata Workaround, SWRST and 9-Clock Bus Recovery](https://carrese.eu/blog/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/)
 
 After a reset in the middle of a transfer, or a glitch on SCL/SDA, a slave can keep SDA low and
 the STM32F1/F4 I2C peripheral can keep `BUSY` set: every transfer then ends in `HAL_BUSY`.

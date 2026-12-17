@@ -1,6 +1,6 @@
 /*
  * STM32L4: the IWDG in Stop mode and under the debugger, DBGMCU freeze bit vs FLASH_OPTR (STM32L476).
- * Article: https://blog.carrese.eu/articles/2026-12-15-stm32l4-iwdg-reset-stop-standby-debug-freeze/
+ * Article: https://carrese.eu/blog/articles/2026-12-15-stm32l4-iwdg-reset-stop-standby-debug-freeze/
  *
  * The program reads the state of the two freeze mechanisms (the article's wdg_read_state()),
  * starts the IWDG with a 1 s timeout, waits 3 s feeding it (time to attach a debugger), then

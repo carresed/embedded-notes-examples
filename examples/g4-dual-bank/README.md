@@ -1,6 +1,6 @@
 # Dual-bank flash on the STM32G474: program Bank 2, swap the banks
 
-Article: [STM32 Flash Dual Bank Mode: Enabling Bank Swap for Safe OTA Updates on G4, L4 and U5](https://blog.carrese.eu/articles/2026-06-13-stm32-dual-bank-flash-swap-ota/)
+Article: [STM32 Flash Dual Bank Mode: Enabling Bank Swap for Safe OTA Updates on G4, L4 and U5](https://carrese.eu/blog/articles/2026-06-13-stm32-dual-bank-flash-swap-ota/)
 
 The firmware is linked into Bank 1 only (`g474-bank1.ld`, 256 KB), so Bank 2 (0x08040000, 256 KB) holds
 no code. The program decodes `FLASH_OPTR` (DBANK, BFB2) and `SYSCFG_MEMRMP.FB_MODE`, runs the article's

@@ -1,7 +1,7 @@
 /*
  * bxCAN filter banks (32-bit mask, 32-bit list, 16-bit mask), FIFO0/FIFO1 reception and
  * register-level transmit, in silent loopback mode (STM32F407).
- * Article: https://blog.carrese.eu/articles/2026-06-09-stm32-bxcan-filter-config-message-handling/
+ * Article: https://carrese.eu/blog/articles/2026-06-09-stm32-bxcan-filter-config-message-handling/
  *
  * The "Code from the article" blocks are the register-level filter set-up (bank 0 as in the
  * article, banks 1 and 2 are further modes), the register-level transmit, the register-level
