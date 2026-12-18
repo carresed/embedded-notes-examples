@@ -54,6 +54,7 @@ through. Each example keeps the article's code as it is and adds only what is ne
 | [tick64-torn-read](examples/tick64-torn-read) | [Cortex-M: Torn Reads of a 64-bit Tick Counter Shared with an ISR, and Lock-Free Ways to Fix Them](https://carrese.eu/blog/articles/2026-12-11-cortex-m-64-bit-tick-counter-torn-reads/) | STM32F401 · Black Pill | builds in CI |
 | [newlib-locks](examples/newlib-locks) | [FreeRTOS + newlib: printf and malloc from Several Tasks Corrupt the Heap — Locks, Reentrancy and Fixes](https://carrese.eu/blog/articles/2026-12-13-freertos-newlib-malloc-printf-heap-corruption/) | STM32U575 · Nucleo-U575ZI-Q | builds in CI |
 | [l4-iwdg-stop-freeze](examples/l4-iwdg-stop-freeze) | [STM32L4: IWDG Resets in Stop/Standby and While Debugging — DBGMCU Freeze Bits vs FLASH_OPTR](https://carrese.eu/blog/articles/2026-12-15-stm32l4-iwdg-reset-stop-standby-debug-freeze/) | STM32L476 · Nucleo-L476RG | builds in CI |
+| [pwm-preload-glitch](examples/pwm-preload-glitch) | [STM32 PWM Glitch When Changing Period or Duty: ARPE, OCxPE and Atomic ARR/CCR Updates](https://carrese.eu/blog/articles/2026-12-18-stm32-pwm-glitch-arr-ccr-preload/) | STM32F401 · Black Pill | builds in CI |
 
 **Status:** *tested on hardware* means I ran it on the board listed and saw the documented result.
 *Builds in CI* means it compiles cleanly for that MCU on every push but has not been run on a
